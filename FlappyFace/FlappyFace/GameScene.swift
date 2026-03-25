@@ -392,10 +392,16 @@ class GameScene: SKScene, SKPhysicsContactDelegate {
         scoreLabel.text = "\(score)"
         let pop = SKAction.sequence([.scale(to: 1.4, duration: 0.08), .scale(to: 1, duration: 0.08)])
         scoreLabel.run(pop)
+        // Haptic
+        let generator = UIImpactFeedbackGenerator(style: .light)
+        generator.impactOccurred()
     }
 
     private func die() {
         state = .dead
+        // Death haptic
+        let notify = UINotificationFeedbackGenerator()
+        notify.notificationOccurred(.error)
         removeAction(forKey: "pipes")
         ground1.removeAllActions()
         ground2.removeAllActions()
@@ -457,6 +463,16 @@ class GameScene: SKScene, SKPhysicsContactDelegate {
         bestLbl.fontColor = UIColor(red: 0.4, green: 0.4, blue: 0.1, alpha: 1)
         bestLbl.position = CGPoint(x: 0, y: -18)
         panel.addChild(bestLbl)
+
+        // Medal
+        let medal = SKLabelNode(fontNamed: "Helvetica")
+        medal.fontSize = 36
+        medal.position = CGPoint(x: 90, y: 18)
+        if score >= 40      { medal.text = "🏆" }
+        else if score >= 20 { medal.text = "🥇" }
+        else if score >= 10 { medal.text = "🥈" }
+        else if score >= 5  { medal.text = "🥉" }
+        panel.addChild(medal)
 
         let restart = SKLabelNode(fontNamed: "Helvetica-Bold")
         restart.text = "Tap to play again"

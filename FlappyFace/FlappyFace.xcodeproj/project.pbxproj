@@ -17,6 +17,7 @@
 		AA000008 /* FacePickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100008 /* FacePickerViewController.swift */; };
 		AA000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA100009 /* Assets.xcassets */; };
 		AA000010 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = AA100010 /* Info.plist */; };
+		AA000013 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA100013 /* LaunchScreen.storyboard */; };
 		AA000011 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA100011 /* SpriteKit.framework */; };
 		AA000012 /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AA100012 /* Vision.framework */; };
 /* End PBXBuildFile section */
@@ -35,6 +36,7 @@
 		AA100010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		AA100011 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
 		AA100012 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		AA100013 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = "Base.lproj/LaunchScreen.storyboard"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -62,6 +64,7 @@
 		AA300001 /* FlappyFace */ = {
 			isa = PBXGroup;
 			children = (
+				AA100013 /* LaunchScreen.storyboard */,
 				AA100001 /* AppDelegate.swift */,
 				AA100002 /* GameViewController.swift */,
 				AA100003 /* GameScene.swift */,
@@ -152,6 +155,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA000009 /* Assets.xcassets in Resources */,
+				AA000013 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
